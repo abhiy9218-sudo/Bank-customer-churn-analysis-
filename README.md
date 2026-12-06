@@ -24,27 +24,29 @@ Banks invest significant resources in acquiring new customers. However, customer
 
 :- TOOLS & TECHNOLOGY USED 
 > SQL
-  Identify the total customer
-  churned customers
-  churn rate
-  churn by gender
-  churn by geography
-  age group analysis
-  average balance by churn
-  credit score analysis
-  active members vs churn
-  product vs churn 
-> PYTHON ANALYSIS 
-  observation of data
-  Exploratory data analysis
-  churn distribution
-  churn by gender
-  churn by geography
-  age distribution
-  age vs churn
-  balance vs churn
-  correlation heatmap
-  top insights python
+-  Identify the total customer
+-  churned customers
+-  churn rate
+-  churn by gender
+-  churn by geography
+-  age group analysis
+-  average balance by churn
+-  credit score analysis
+-  active members vs churn
+-  product vs churn
+  
+> PYTHON ANALYSIS
+
+-  observation of data
+-  Exploratory data analysis
+-  churn distribution
+-  churn by gender
+-  churn by geography
+-  age distribution
+-  age vs churn
+-  balance vs churn
+-  correlation heatmap
+-  top insights python
 
 > POWER BI 
 
